@@ -15,7 +15,7 @@ make -C "$ROOT" unittest
 
 echo "=== Building PP unit tests ==="
 mkdir -p "$TESTS/pp_bin"
-EXTERN="$ROOT/extern"
+EXTERN="$ROOT/ppi"
 for src in "$TESTS"/pp/*.pp; do
   name=$(basename "$src" .pp)
   bin="$TESTS/pp_bin/${name}_unittest"
