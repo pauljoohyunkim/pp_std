@@ -1,6 +1,6 @@
 func main :: () -> int32 {
     {
-        let p :: PP_AllocBytes = pp_alloc_bytes_allocate(16ul);
+        let p :: PP_AllocBytes = pp_alloc_bytes_allocate(16uz);
         if ((p as ptr[uint8]) == nullptr[uint8]) {
             pp_print_string("FAIL_ALLOC\n");
         } else {
