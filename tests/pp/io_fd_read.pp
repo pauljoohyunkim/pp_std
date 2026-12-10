@@ -6,8 +6,8 @@ func main :: () -> int32 {
             pp_print_string("FAIL_OPEN\n");
         } else {
             let data :: const [uint8:5u] = @"data";
-            let written :: int64 = pp_fd_write(fd, @data as ptr[const uint8], 4ul);
-            if (written != 4l) {
+            let written :: isize = pp_fd_write(fd, @data as ptr[const uint8], 4uz);
+            if (written != 4z) {
                 pp_print_string("FAIL_WRITE\n");
             } else {
                 let seek :: int64 = pp_fd_seek(fd, 0l, PP_Whence::Set);
@@ -15,8 +15,8 @@ func main :: () -> int32 {
                     pp_print_string("FAIL_SEEK\n");
                 } else {
                     let buf :: [uint8:8u] = [uint8:8u; 0uss];
-                    let read_bytes :: int64 = pp_fd_read(fd, @buf as ptr[uint8], 4ul);
-                    if (read_bytes == 4l) {
+                    let read_bytes :: isize = pp_fd_read(fd, @buf as ptr[uint8], 4uz);
+                    if (read_bytes == 4z) {
                         pp_print_string("PASS_READ\n");
                     } else {
                         pp_print_string("FAIL_READ\n");

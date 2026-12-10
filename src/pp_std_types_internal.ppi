@@ -1,0 +1,11 @@
+struct pp_string {
+    strptr :: ptr[const uint8];
+    len :: usize;
+}
+
+struct pp_list {
+    data :: ptr[void];
+    len :: usize;
+    cap :: usize;
+    elem_size :: usize;
+}

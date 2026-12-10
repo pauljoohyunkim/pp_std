@@ -6,8 +6,8 @@ func main :: () -> int32 {
             pp_print_string("FAIL_OPEN\n");
         } else {
             let data :: const [uint8:4u] = @"fd\n";
-            let written :: int64 = pp_fd_write(fd, @data as ptr[const uint8], 3ul);
-            if (written == 3l) {
+            let written :: isize = pp_fd_write(fd, @data as ptr[const uint8], 3uz);
+            if (written == 3z) {
                 pp_print_string("PASS\n");
             } else {
                 pp_print_string("FAIL_WRITE\n");

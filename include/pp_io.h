@@ -21,7 +21,7 @@ int32_t pp_input_char(void);
 typedef int32_t PP_FD;
 
 /* Access/creation flags. The bit values must match the members of the PP_FD_OpenFlags flag
- * declared in lib/pp_std/extern/pp_io.ppi. Read-only is 0 (PP_FD_OpenFlags::none). */
+ * declared in lib/pp_std/ppi/pp_io.ppi. Read-only is 0 (PP_FD_OpenFlags::none). */
 typedef uint32_t PP_FD_OpenFlags;
 #define PP_O_WRITE 1u
 #define PP_O_RDWR 2u
@@ -30,7 +30,7 @@ typedef uint32_t PP_FD_OpenFlags;
 #define PP_O_TRUNC 512u
 #define PP_O_APPEND 1024u
 
-/* Origin selector for pp_fd_seek; values must match the PP_Whence enum in extern/pp_io.ppi. */
+/* Origin selector for pp_fd_seek; values must match the PP_Whence enum in ppi/pp_io.ppi. */
 typedef int32_t PP_Whence;
 #define PP_SEEK_SET 0
 #define PP_SEEK_CUR 1
